@@ -270,13 +270,12 @@
     "@babel/types" "^7.2.0"
 
 "@babel/helpers@^7.6.0", "@babel/helpers@^7.6.2":
-  version "7.6.2"
-  resolved "https://registry.yarnpkg.com/@babel/helpers/-/helpers-7.6.2.tgz#681ffe489ea4dcc55f23ce469e58e59c1c045153"
-  integrity sha512-3/bAUL8zZxYs1cdX2ilEE0WobqbCmKWr/889lf2SS0PpDcpEIY8pb1CCyz0pEcX3pEb+MCbks1jIokz2xLtGTA==
+  version "7.29.20"
+  resolved "https://registry.yarnpkg.com/@babel/helpers/-/helpers-7.29.20.tgz#dcb0a9cdc381048e47764ed96d1ee42735c9a51c"
+  integrity sha512-4XQ2h72x+yjcaUL1YSrHhd/OOzR5AKC6eIVS1goz1/4oGAMzRAyAiHPUKzHPmia/HWVna43J4IC148e6jEMIUg==
   dependencies:
-    "@babel/template" "^7.6.0"
-    "@babel/traverse" "^7.6.2"
-    "@babel/types" "^7.6.0"
+    "@babel/template" "^7.29.17"
+    "@babel/types" "^7.29.20"
 
 "@babel/highlight@^7.0.0":
   version "7.5.0"
